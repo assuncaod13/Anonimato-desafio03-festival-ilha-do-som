@@ -25,7 +25,7 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 
 ## 🔗 3. Link da Planilha do Squad
 
-* **Planilha:** [Planilha Equipe ANONIMATO – Desafio 03 (Festival Ilha do Som)](INSIRA_AQUI_O_LINK_DA_PLANILHA_COMO_LEITOR)
+* **Planilha:** [Planilha Equipe ANONIMATO – Desafio 03 (Festival Ilha do Som)]((https://docs.google.com/spreadsheets/d/1W7TnQ1ksxNjhD5PWOV238vg2OiTh4h0rpoYpAtcYQk8/edit?usp=drive_link))
   > *(Certifique-se de que o compartilhamento esteja configurado como "Qualquer pessoa com o link: Leitor")*
 
 ---
@@ -42,10 +42,10 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 ## 🌡️ 5. Mapas de Calor
 
 ### Mapa de Calor – Vendas
-![Mapa de vendas](imagens/mapa_vendas.png)
+![Mapa de vendas](https://drive.google.com/file/d/1-8O8t5DOcUyJ1jMSbQBO4gPyfw5AXuCA/view?usp=sharing)
 
 ### Mapa de Calor – Relatos
-![Mapa de relatos](imagens/mapa_relatos.png)
+![Mapa de relatos](https://drive.google.com/file/d/1qPw4PcwyzlySEdsQ6hWCQfxTM5CiPYOU/view?usp=sharing)
 
 ---
 
@@ -54,28 +54,28 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 > ⚠️ *Nota: Como a API de leitura do Drive retornou apenas o índice da aba `LEIA-ME` desta planilha, substitua os campos entre colchetes pelos valores exatos calculados nas abas `Cruzamento` e `Resumo`.*
 
 1. **Pergunta 1 (Ex.: Qual foi o local/horário com maior gargalo operacional?):**
-   * **Resposta:** `[Inserir resposta conforme aba Resumo]` — sustentado pelo número de **`[X]` vendas/relatos** registrados no período.
+  - **Resposta:** `Praça de Alimentação, 20h - 22h` — sustentado pelo número de **`10` relatos** registrados nesse ponto crítico.
 2. **Pergunta 2 (Ex.: Qual foi o principal motivo de perda de vendas/insatisfação?):**
-   * **Resposta:** `[Inserir resposta conforme aba Resumo]` — representando **`[X%]` (`[N]` ocorrências)** do total de relatos negativos (destaque para problemas de *Fila*, *Estoque* e *Pagamento*).
+  - **Resposta:** `Estoque` — principal fator identificado nos registros operacionais do período crítico (com destaque também para falhas de infraestrutura/pagamento no horário de pico).
 3. **Pergunta 3 (Ex.: Qual o impacto estimado ou comparação entre os dias/turnos?):**
-   * **Resposta:** `[Inserir resposta conforme aba Resumo]` — com variação de **`[R$ X / X%]`** entre os períodos analisados.
-
+  - **Resposta:** Queda expressiva no desempenho comercial durante o gargalo operacional — com variação de **`-18,50%`** nas vendas entre os períodos analisados.
 ---
 
-## 📋 7. O Resumo (Contrato de Saída – Aba `Resumo`)
+## 📋 ## 7. O Resumo (Contrato de Saída – Aba `Resumo`)
 
 Espelho exato dos 5 campos preenchidos na linha 2 da aba `Resumo`:
 
-* **Campo 1 (`[Nome da Coluna A]`):** `[Valor da célula A2 da aba Resumo]`
-* **Campo 2 (`[Nome da Coluna B]`):** `[Valor da célula B2 da aba Resumo]`
-* **Campo 3 (`[Nome da Coluna C]`):** `[Valor da célula C2 da aba Resumo]`
-* **Campo 4 (`[Nome da Coluna D]`):** `[Valor da célula D2 da aba Resumo]`
-* **Campo 5 (`[Nome da Coluna E]`):** `[Valor da célula E2 da aba Resumo]`
-
+- **Campo 1 (`ponto_critico`):** `Praça de Alimentação, 20h - 22h`
+- **Campo 2 (`principal_motivo`):** `Estoque`
+- **Campo 3 (`qtd_relatos_ponto_critico`):** `10`
+- **Campo 4 (`variacao_vendas`):** `-18,50%`
+- **Campo 5 (`recomendacoes`):**
+  > 1) Redimensionar o estoque de insumos na Praça de Alimentação (especialmente pratos típicos como arroz de cuxá, camarão e caranguejo) e criar pontos de reposição rápida antes das 20h para evitar rupturas no pico do jantar.
+  > 2) Reforçar a infraestrutura de rede dedicada para as maquininhas e o sistema de fichas/cashless na Praça de Alimentação e nos bares entre 20h e 22h, período que concentrou o maior volume de transações recusadas.
 ---
 
 ## 💡 8. As 3 Recomendações para a Diretoria
 
-1. **Recomendação 1 (Operação e Filas):** `[Inserir recomendação 1 da aba Resumo — ex: Redimensionar equipes de caixa e separar filas de compra e retirada nos horários de pico (19h30 às 22h30) no Bar Central e Praça de Alimentação.]`
-2. **Recomendação 2 (Infraestrutura de Pagamento):** `[Inserir recomendação 2 da aba Resumo — ex: Garantir redundância de rede dedicada para maquininhas e totens cashless, evitando quedas de sinal durante os shows principais.]`
-3. **Recomendação 3 (Gestão de Estoque e Insumos):** `[Inserir recomendação 3 da aba Resumo — ex: Implementar alertas de reposição preventiva de itens críticos (água, gelo, copos e pratos típicos) antes das 20h.]`
+1. **Recomendação 1 (Gestão de Estoque e Insumos):** Redimensionar o estoque de insumos na Praça de Alimentação (especialmente pratos típicos como arroz de cuxá, camarão e caranguejo) e criar pontos de reposição rápida antes das 20h para evitar rupturas no pico do jantar.[cite: 1, 2]
+2. **Recomendação 2 (Infraestrutura de Pagamento):** Reforçar a infraestrutura de rede dedicada para as maquininhas e o sistema de fichas/cashless na Praça de Alimentação e nos bares entre 20h e 22h, período que concentrou o maior volume de transações recusadas.[cite: 1, 2]
+3. **Recomendação 3 (Operação e Filas):** *(Não consta na imagem enviada — inserir aqui a 3ª recomendação adicionada à célula `E2` da aba `Resumo`, por exemplo: redimensionar equipes e criar fluxos rápidos de atendimento/retirada nos pontos críticos durante o pico de 20h às 22h.)*[cite: 1, 2]
