@@ -25,7 +25,7 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 
 ## 🔗 3. Link da Planilha do Squad
 
-* **Planilha:** [Planilha Equipe ANONIMATO – Desafio 03 (Festival Ilha do Som)]((https://docs.google.com/spreadsheets/d/1W7TnQ1ksxNjhD5PWOV238vg2OiTh4h0rpoYpAtcYQk8/edit?usp=drive_link))
+* **Planilha:** [Planilha Equipe ANONIMATO – Desafio 03 (Festival Ilha do Som)](https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/_Planilha%20Equipe%20ANONIMATO%20%E2%80%93%20Desafio%2003%20(Festival%20Ilha%20do%20Som).xlsx)
   > *(Certifique-se de que o compartilhamento esteja configurado como "Qualquer pessoa com o link: Leitor")*
 
 ---
