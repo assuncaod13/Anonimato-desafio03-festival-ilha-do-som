@@ -42,7 +42,7 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 ## 🌡️ 5. Mapas de Calor
 
 ### Mapa de Calor – Vendas
-![Mapa de vendas]((https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/mapa%20de%20vendas.png))
+![Mapa de vendas](https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/mapa%20de%20vendas.png)
 
 ### Mapa de Calor – Relatos
 ![Mapa de relatos](https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/mapa%20relatos.png)
