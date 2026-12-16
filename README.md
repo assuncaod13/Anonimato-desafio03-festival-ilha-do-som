@@ -42,26 +42,26 @@ Análise de dados operacionais e relatos do público do **Festival Ilha do Som**
 ## 🌡️ 5. Mapas de Calor
 
 ### Mapa de Calor – Vendas
-![Mapa de vendas](https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/mapa%20de%20vendas.png)
+![Mapa de vendas](mapa%20de%20vendas.png)
 
 ### Mapa de Calor – Relatos
-![Mapa de relatos](https://github.com/assuncaod13/Anonimato-desafio03-festival-ilha-do-som/blob/main/mapa%20relatos.png)
+![Mapa de relatos](mapa%20relatos.png)
 
 ---
 
 ## ❓ 6. Respostas às 3 Perguntas (com os números que as sustentam)
 
-> ⚠️ *Nota: Como a API de leitura do Drive retornou apenas o índice da aba `LEIA-ME` desta planilha, substitua os campos entre colchetes pelos valores exatos calculados nas abas `Cruzamento` e `Resumo`.*
 
-1. **Pergunta 1 (Ex.: Qual foi o local/horário com maior gargalo operacional?):**
+1. **Pergunta 1: Qual foi o local/horário com maior gargalo operacional?**
   - **Resposta:** `Praça de Alimentação, 20h - 22h` — sustentado pelo número de **`10` relatos** registrados nesse ponto crítico.
-2. **Pergunta 2 (Ex.: Qual foi o principal motivo de perda de vendas/insatisfação?):**
+2. **Pergunta 2: Qual foi o principal motivo de perda de vendas/insatisfação?**
   - **Resposta:** `Estoque` — principal fator identificado nos registros operacionais do período crítico (com destaque também para falhas de infraestrutura/pagamento no horário de pico).
-3. **Pergunta 3 (Ex.: Qual o impacto estimado ou comparação entre os dias/turnos?):**
+3. **Pergunta 3: Qual o impacto estimado ou comparação entre os dias/turnos?**
   - **Resposta:** Queda expressiva no desempenho comercial durante o gargalo operacional — com variação de **`-18,50%`** nas vendas entre os períodos analisados.
+
 ---
 
-## 📋 ## 7. O Resumo (Contrato de Saída – Aba `Resumo`)
+## 📋 7. O Resumo (Contrato de Saída – Aba `Resumo`)
 
 Espelho exato dos 5 campos preenchidos na linha 2 da aba `Resumo`:
 
@@ -72,10 +72,12 @@ Espelho exato dos 5 campos preenchidos na linha 2 da aba `Resumo`:
 - **Campo 5 (`recomendacoes`):**
   > 1) Redimensionar o estoque de insumos na Praça de Alimentação (especialmente pratos típicos como arroz de cuxá, camarão e caranguejo) e criar pontos de reposição rápida antes das 20h para evitar rupturas no pico do jantar.
   > 2) Reforçar a infraestrutura de rede dedicada para as maquininhas e o sistema de fichas/cashless na Praça de Alimentação e nos bares entre 20h e 22h, período que concentrou o maior volume de transações recusadas.
+  > 3) Aumentar o número de caixas abertos e separar as filas de compra de ficha e retirada de pedidos nos horários de pico (18h às 22h) no Bar Central e na Praça de Alimentação para reduzir desistências.
+
 ---
 
 ## 💡 8. As 3 Recomendações para a Diretoria
 
-1. **Recomendação 1 (Gestão de Estoque e Insumos):** Redimensionar o estoque de insumos na Praça de Alimentação (especialmente pratos típicos como arroz de cuxá, camarão e caranguejo) e criar pontos de reposição rápida antes das 20h para evitar rupturas no pico do jantar.[cite: 1, 2]
-2. **Recomendação 2 (Infraestrutura de Pagamento):** Reforçar a infraestrutura de rede dedicada para as maquininhas e o sistema de fichas/cashless na Praça de Alimentação e nos bares entre 20h e 22h, período que concentrou o maior volume de transações recusadas.[cite: 1, 2]
-3. **Recomendação 3 (Operação e Filas):** *(Não consta na imagem enviada — inserir aqui a 3ª recomendação adicionada à célula `E2` da aba `Resumo`, por exemplo: redimensionar equipes e criar fluxos rápidos de atendimento/retirada nos pontos críticos durante o pico de 20h às 22h.)*[cite: 1, 2]
+1. **Recomendação 1 (Gestão de Estoque e Insumos):** Redimensionar o estoque de insumos na Praça de Alimentação (especialmente pratos típicos como arroz de cuxá, camarão e caranguejo) e criar pontos de reposição rápida antes das 20h para evitar rupturas no pico do jantar.
+2. **Recomendação 2 (Infraestrutura de Pagamento):** Reforçar a infraestrutura de rede dedicada para as maquininhas e o sistema de fichas/cashless na Praça de Alimentação e nos bares entre 20h e 22h, período que concentrou o maior volume de transações recusadas.
+3. **Recomendação 3 (Operação e Filas):** Aumentar o número de caixas abertos e separar as filas de compra de ficha e retirada de pedidos nos horários de pico (18h às 22h) no Bar Central e na Praça de Alimentação para reduzir desistências.
